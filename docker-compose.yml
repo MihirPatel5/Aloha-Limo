@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  django:
+    build: .
+    volumes:
+      - static_volume:/app/staticfiles
+      - media_volume:/app/media
+      - sqlite_data:/app/data  # Persistent storage for SQLite database
+    expose:
+      - 8000
+    environment:
+      - DJANGO_SETTINGS_MODULE=${DJANGO_SETTINGS_MODULE:-core.settings}
+    restart: unless-stopped
+
+  nginx:
+    image: nginx:alpine
+    volumes:
+      - static_volume:/app/staticfiles
+      - media_volume:/app/media
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf  # Copy default.conf to Nginx
+    expose:
+      - 80
+    depends_on:
+      - django
+    restart: unless-stopped
+
+volumes:
+  static_volume:
+  media_volume:
+  sqlite_data:  # Volume for SQLite database

@@ -1,0 +1,31 @@
+# Ignore Python cache files
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+
+# Ignore database
+data/
+*.sqlite*
+
+# Ignore build artifacts
+build/
+dist/
+*.egg-info/
+
+# Ignore everything in the media directory except .gitkeep
+media/*
+!media/.gitkeep
+
+# Ignore everything in the static directory except .gitkeep
+static/*
+!static/.gitkeep
+
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#Ignore envfile

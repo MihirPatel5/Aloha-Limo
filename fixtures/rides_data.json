@@ -1,0 +1,1157 @@
+[
+{
+  "model": "rides.cartype",
+  "pk": 1,
+  "fields": {
+    "status_changed": "2024-12-17T09:09:44Z",
+    "name": "Compact SUV",
+    "seating_capacity": 4,
+    "luggage_capacity": 4,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "",
+    "image_ppoi": "0.5x0.5"
+  }
+},
+{
+  "model": "rides.cartype",
+  "pk": 2,
+  "fields": {
+    "status_changed": "2024-12-17T09:09:44Z",
+    "name": "Full Size SUV",
+    "seating_capacity": 6,
+    "luggage_capacity": 6,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "",
+    "image_ppoi": "0.5x0.5"
+  }
+},
+{
+  "model": "rides.cartype",
+  "pk": 3,
+  "fields": {
+    "status_changed": "2024-12-17T09:09:44Z",
+    "name": "Stretch Limo",
+    "seating_capacity": 8,
+    "luggage_capacity": 6,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "",
+    "image_ppoi": "0.5x0.5"
+  }
+},
+{
+  "model": "rides.cartype",
+  "pk": 4,
+  "fields": {
+    "status_changed": "2024-12-17T09:09:44Z",
+    "name": "Stretch SUV",
+    "seating_capacity": 14,
+    "luggage_capacity": 6,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "",
+    "image_ppoi": "0.5x0.5"
+  }
+},
+{
+  "model": "rides.cartype",
+  "pk": 5,
+  "fields": {
+    "status_changed": "2024-12-17T09:09:44Z",
+    "name": "Transit Van",
+    "seating_capacity": 14,
+    "luggage_capacity": 14,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "car_types/Printable_Motu_Patlu_Coloring_Sheet_gbFjo11.jpeg",
+    "image_ppoi": "0.5x0.5"
+  }
+},
+{
+  "model": "rides.cartype",
+  "pk": 6,
+  "fields": {
+    "status_changed": "2024-12-17T09:09:44Z",
+    "name": "Executive Van",
+    "seating_capacity": 14,
+    "luggage_capacity": 14,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "car_types/acrylic_12x4.jpg",
+    "image_ppoi": "0.5x0.5"
+  }
+},
+{
+  "model": "rides.cartype",
+  "pk": 7,
+  "fields": {
+    "status_changed": "2025-01-03T10:59:21Z",
+    "name": "Sedan",
+    "seating_capacity": 3,
+    "luggage_capacity": 3,
+    "min_hire_hours": "2.00",
+    "status": "active",
+    "image": "car_types/Screenshot_2_hRRGmnR.png",
+    "image_ppoi": "0.39x0.35"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 1,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60088"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 2,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60601"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 3,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60602"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 4,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60603"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 5,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60604"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 6,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60605"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 7,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60606"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 8,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60607"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 9,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60608"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 10,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60609"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 11,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60610"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 12,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60611"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 13,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60612"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 14,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60613"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 15,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60614"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 16,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60615"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 17,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60616"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 18,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60617"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 19,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60618"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 20,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60619"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 21,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60620"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 22,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60621"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 23,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60622"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 24,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60623"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 25,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60624"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 26,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60625"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 27,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60626"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 28,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60628"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 29,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60629"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 30,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60630"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 31,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60631"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 32,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60632"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 33,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60633"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 34,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60634"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 35,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60636"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 36,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60637"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 37,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60638"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 38,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60639"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 39,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60640"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 40,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60641"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 41,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60642"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 42,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60643"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 43,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60644"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 44,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60645"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 45,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60646"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 46,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60647"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 47,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60649"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 48,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60651"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 49,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60652"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 50,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60653"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 51,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60654"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 52,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60655"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 53,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60656"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 54,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60657"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 55,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60659"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 56,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60660"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 57,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60661"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 58,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60664"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 59,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60666"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 60,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60668"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 61,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60669"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 62,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60670"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 63,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60673"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 64,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60674"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 65,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60675"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 66,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60677"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 67,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60678"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 68,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60680"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 69,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60681"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 70,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60682"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 71,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60684"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 72,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60685"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 73,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60686"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 74,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60687"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 75,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60688"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 76,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60689"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 77,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60690"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 78,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60691"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 79,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60693"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 80,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60694"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 81,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60695"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 82,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60696"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 83,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60697"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 84,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60699"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 85,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60701"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 86,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60706"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 87,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60707"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 88,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60803"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 89,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60804"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 90,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60805"
+  }
+},
+{
+  "model": "rides.zipcode",
+  "pk": 91,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-16T10:23:13Z",
+    "zip_code": "60827"
+  }
+},
+{
+  "model": "rides.airport",
+  "pk": 1,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-18T08:50:44.126Z",
+    "name": "O'Hare International Airport",
+    "code": "ORD",
+    "latitude": "41.9786110",
+    "longitude": "-87.9047240",
+    "address": "O'Hare International Airport, Chicago, IL",
+    "zip_code": "60666"
+  }
+},
+{
+  "model": "rides.airport",
+  "pk": 2,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T09:19:08Z",
+    "name": "Midway International Airport",
+    "code": "MDW",
+    "latitude": "41.7883000",
+    "longitude": "-87.7407000",
+    "address": "Midway International Airport, Chicago, IL",
+    "zip_code": "60638"
+  }
+},
+{
+  "model": "rides.airportpickuppoint",
+  "pk": 1,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-18T08:51:17.936Z",
+    "name": "CURBSIDE",
+    "inside": false,
+    "instructions": "Call/Text your driver when ready to go."
+  }
+},
+{
+  "model": "rides.airportpickuppoint",
+  "pk": 2,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:40:07Z",
+    "name": "Greet @ Baggage Claim",
+    "inside": true,
+    "instructions": "Inside Greet & Meet with luggage assistance."
+  }
+},
+{
+  "model": "rides.airportpickuppoint",
+  "pk": 3,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:40:39Z",
+    "name": "Greet @ Escalator",
+    "inside": true,
+    "instructions": "Inside Greet & Meet with luggage assistance."
+  }
+},
+{
+  "model": "rides.airportpickuppoint",
+  "pk": 4,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-18T08:51:44.936Z",
+    "name": "Greet International",
+    "inside": true,
+    "instructions": "Inside Greet & Meet with luggage assistance."
+  }
+},
+{
+  "model": "rides.airportpickupoption",
+  "pk": 1,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:41:53Z",
+    "airport": 1,
+    "pickup_point": 1,
+    "price": "0.00",
+    "special_notes": ""
+  }
+},
+{
+  "model": "rides.airportpickupoption",
+  "pk": 2,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:43:01Z",
+    "airport": 1,
+    "pickup_point": 2,
+    "price": "30.00",
+    "special_notes": ""
+  }
+},
+{
+  "model": "rides.airportpickupoption",
+  "pk": 3,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:43:13Z",
+    "airport": 1,
+    "pickup_point": 3,
+    "price": "30.00",
+    "special_notes": ""
+  }
+},
+{
+  "model": "rides.airportpickupoption",
+  "pk": 4,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-18T09:48:22.465Z",
+    "airport": 1,
+    "pickup_point": 4,
+    "price": "40.00",
+    "special_notes": ""
+  }
+},
+{
+  "model": "rides.airportpickupoption",
+  "pk": 5,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:43:27Z",
+    "airport": 2,
+    "pickup_point": 1,
+    "price": "0.00",
+    "special_notes": ""
+  }
+},
+{
+  "model": "rides.airportpickupoption",
+  "pk": 6,
+  "fields": {
+    "status": "active",
+    "status_changed": "2024-12-17T11:43:40Z",
+    "airport": 2,
+    "pickup_point": 3,
+    "price": "30.00",
+    "special_notes": ""
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 1,
+  "fields": {
+    "car_type": 1,
+    "base_price": "100.00",
+    "miles_rate": "2.00",
+    "hourly_rate": "60.00"
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 2,
+  "fields": {
+    "car_type": 7,
+    "base_price": "50.00",
+    "miles_rate": "1.00",
+    "hourly_rate": "60.00"
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 3,
+  "fields": {
+    "car_type": 6,
+    "base_price": "200.00",
+    "miles_rate": "2.50",
+    "hourly_rate": "120.00"
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 4,
+  "fields": {
+    "car_type": 5,
+    "base_price": "220.00",
+    "miles_rate": "3.00",
+    "hourly_rate": "150.00"
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 5,
+  "fields": {
+    "car_type": 4,
+    "base_price": "200.00",
+    "miles_rate": "5.00",
+    "hourly_rate": "160.00"
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 8,
+  "fields": {
+    "car_type": 2,
+    "base_price": "250.00",
+    "miles_rate": "4.00",
+    "hourly_rate": "180.00"
+  }
+},
+{
+  "model": "rides.cartypepricing",
+  "pk": 9,
+  "fields": {
+    "car_type": 3,
+    "base_price": "200.00",
+    "miles_rate": "3.00",
+    "hourly_rate": "150.00"
+  }
+},
+{
+  "model": "rides.childseat",
+  "pk": 1,
+  "fields": {
+    "name": "forward_facing",
+    "price": "25.00"
+  }
+},
+{
+  "model": "rides.childseat",
+  "pk": 2,
+  "fields": {
+    "name": "rear_facing",
+    "price": "25.00"
+  }
+},
+{
+  "model": "rides.childseat",
+  "pk": 3,
+  "fields": {
+    "name": "booster",
+    "price": "20.00"
+  }
+}
+]

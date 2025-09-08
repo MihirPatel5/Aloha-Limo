@@ -1,0 +1,5 @@
+from .settings_service import SettingService
+
+Settings = SettingService()
+
+__all__ = ['Settings']

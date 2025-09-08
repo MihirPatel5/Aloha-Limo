@@ -1,0 +1,18 @@
+# Ignore git files
+.git
+.gitignore
+.gitkeep
+
+# Ignore Dockerfile and docker-compose.yml
+Dockerfile
+docker-compose.yml
+
+# Ignore nginx files
+nginx
+
+# Ignore IDE/editor specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
